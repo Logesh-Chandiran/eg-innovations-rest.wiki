@@ -3,7 +3,7 @@ To get the list of Enabled & Disabled Tests
 ## URL Pattern
 http://localhost:6565/rest/v1/show/EnableDisableTests
 ## Input
-Headers[Authorization:Basic XXXXXXXXXXX, manager-host:eginnovations.com, manager-port:8088, manager-ssl:false, Content-Type:[{"key":"Content-Type","value":"application/json","description":""}]]
+Headers[Authorization:Basic XXXXXXXXXXX, manager-host:eginnovations.com, manager-port:8088, manager-ssl:false, Content-Type:application/json]
 {
 	"parameters" : {
 		"componenttype" : "JBoss AS/EAP"
